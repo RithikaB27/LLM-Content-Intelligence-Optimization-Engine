@@ -1,0 +1,1 @@
+{'common_themes': [('pricing', 3), ('amenities', 3), ('location', 3), ('property_types', 3), ('connectivity', 1)], 'keyword_frequency': Counter({'rent in koramangala': 1, 'flats for rent in koramangala': 0, 'apartment for rent in koramangala': 0}), 'keyword_avg_position': {'rent in koramangala': 26.0}}

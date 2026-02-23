@@ -1,0 +1,69 @@
+{
+    "chatgpt": {
+        "keywords": {
+            "rent in koramangala": {
+                "count": 1,
+                "first_position": 26
+            },
+            "flats for rent in koramangala": {
+                "count": 0,
+                "first_position": -1
+            },
+            "apartment for rent in koramangala": {
+                "count": 0,
+                "first_position": -1
+            }
+        },
+        "themes": [
+            "pricing",
+            "amenities",
+            "location",
+            "connectivity",
+            "property_types"
+        ]
+    },
+    "gemini": {
+        "keywords": {
+            "rent in koramangala": {
+                "count": 0,
+                "first_position": -1
+            },
+            "flats for rent in koramangala": {
+                "count": 0,
+                "first_position": -1
+            },
+            "apartment for rent in koramangala": {
+                "count": 0,
+                "first_position": -1
+            }
+        },
+        "themes": [
+            "pricing",
+            "amenities",
+            "location",
+            "property_types"
+        ]
+    },
+    "aimode": {
+        "keywords": {
+            "rent in koramangala": {
+                "count": 0,
+                "first_position": -1
+            },
+            "flats for rent in koramangala": {
+                "count": 0,
+                "first_position": -1
+            },
+            "apartment for rent in koramangala": {
+                "count": 0,
+                "first_position": -1
+            }
+        },
+        "themes": [
+            "pricing",
+            "amenities",
+            "location",
+            "property_types"
+        ]
+    }
+}
